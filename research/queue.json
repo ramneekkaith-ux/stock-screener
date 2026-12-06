@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-11-29T04:28:41+00:00",
+ "generated_at": "2026-12-06T04:30:06+00:00",
  "queue": [
   {
    "symbol": "OPRA",
    "name": "Opera Limited",
    "market": "US",
    "sector": "Communication Services",
-   "score": 86.1,
+   "score": 86.0,
    "value_score": 9.67,
-   "conviction": 89.3,
+   "conviction": 89.2,
    "tag": "cheap",
-   "fcf_yield": 0.1031
+   "fcf_yield": 0.1105
   },
   {
    "symbol": "BOKU.L",
@@ -21,7 +21,7 @@
    "value_score": 10.0,
    "conviction": 92.9,
    "tag": "cheap",
-   "fcf_yield": 0.1643
+   "fcf_yield": 0.1728
   },
   {
    "symbol": "FLXS",
@@ -32,7 +32,7 @@
    "value_score": 10.0,
    "conviction": 88.8,
    "tag": "cheap",
-   "fcf_yield": 0.1498
+   "fcf_yield": 0.1523
   },
   {
    "symbol": "IDHC.L",
@@ -43,7 +43,7 @@
    "value_score": 9.67,
    "conviction": 91.9,
    "tag": "cheap",
-   "fcf_yield": 0.0918
+   "fcf_yield": 0.0841
   },
   {
    "symbol": "STRA",
@@ -54,7 +54,7 @@
    "value_score": 10.0,
    "conviction": 86.9,
    "tag": "cheap",
-   "fcf_yield": 0.1382
+   "fcf_yield": 0.1446
   },
   {
    "symbol": "ELIX.L",
@@ -65,7 +65,7 @@
    "value_score": 10.0,
    "conviction": 90.3,
    "tag": "cheap",
-   "fcf_yield": 0.1416
+   "fcf_yield": 0.1451
   }
  ],
  "next_best": [
@@ -78,7 +78,7 @@
    "value_score": 10.0,
    "conviction": 92.9,
    "tag": "cheap",
-   "fcf_yield": 0.1643
+   "fcf_yield": 0.1728
   },
   {
    "symbol": "FNX.L",
@@ -89,7 +89,7 @@
    "value_score": 9.67,
    "conviction": 92.1,
    "tag": "cheap",
-   "fcf_yield": 0.102
+   "fcf_yield": 0.0997
   },
   {
    "symbol": "IDHC.L",
@@ -100,18 +100,7 @@
    "value_score": 9.67,
    "conviction": 91.9,
    "tag": "cheap",
-   "fcf_yield": 0.0918
-  },
-  {
-   "symbol": "GMR.L",
-   "name": "Gaming Realms plc",
-   "market": "UK",
-   "sector": "Communication Services",
-   "score": 89.1,
-   "value_score": 9.67,
-   "conviction": 91.4,
-   "tag": "cheap",
-   "fcf_yield": 0.0838
+   "fcf_yield": 0.0841
   },
   {
    "symbol": "ELIX.L",
@@ -122,7 +111,7 @@
    "value_score": 10.0,
    "conviction": 90.3,
    "tag": "cheap",
-   "fcf_yield": 0.1416
+   "fcf_yield": 0.1451
   },
   {
    "symbol": "THX.L",
@@ -133,18 +122,7 @@
    "value_score": 10.0,
    "conviction": 89.4,
    "tag": "cheap",
-   "fcf_yield": 0.4633
-  },
-  {
-   "symbol": "OPRA",
-   "name": "Opera Limited",
-   "market": "US",
-   "sector": "Communication Services",
-   "score": 86.1,
-   "value_score": 9.67,
-   "conviction": 89.3,
-   "tag": "cheap",
-   "fcf_yield": 0.1031
+   "fcf_yield": 0.4383
   },
   {
    "symbol": "TRN.L",
@@ -155,7 +133,18 @@
    "value_score": 10.0,
    "conviction": 89.3,
    "tag": "cheap",
-   "fcf_yield": 0.1243
+   "fcf_yield": 0.1275
+  },
+  {
+   "symbol": "OPRA",
+   "name": "Opera Limited",
+   "market": "US",
+   "sector": "Communication Services",
+   "score": 86.0,
+   "value_score": 9.67,
+   "conviction": 89.2,
+   "tag": "cheap",
+   "fcf_yield": 0.1105
   },
   {
    "symbol": "ALFA.L",
@@ -166,7 +155,18 @@
    "value_score": 8.33,
    "conviction": 89.0,
    "tag": "cheap",
-   "fcf_yield": 0.0631
+   "fcf_yield": 0.0626
+  },
+  {
+   "symbol": "LUCE.L",
+   "name": "Luceco plc",
+   "market": "UK",
+   "sector": "Industrials",
+   "score": 84.2,
+   "value_score": 10.0,
+   "conviction": 88.9,
+   "tag": "cheap",
+   "fcf_yield": 0.1315
   },
   {
    "symbol": "FLXS",
@@ -177,7 +177,7 @@
    "value_score": 10.0,
    "conviction": 88.8,
    "tag": "cheap",
-   "fcf_yield": 0.1498
+   "fcf_yield": 0.1523
   },
   {
    "symbol": "ACSO.L",
@@ -188,7 +188,7 @@
    "value_score": 10.0,
    "conviction": 88.1,
    "tag": "cheap",
-   "fcf_yield": 0.167
+   "fcf_yield": 0.1627
   },
   {
    "symbol": "SRB.L",
@@ -199,7 +199,7 @@
    "value_score": 10.0,
    "conviction": 87.4,
    "tag": "cheap",
-   "fcf_yield": 0.237
+   "fcf_yield": 0.2441
   },
   {
    "symbol": "SUP.L",
@@ -210,7 +210,7 @@
    "value_score": 9.67,
    "conviction": 87.3,
    "tag": "cheap",
-   "fcf_yield": 0.092
+   "fcf_yield": 0.0927
   },
   {
    "symbol": "ALTN.L",
@@ -221,7 +221,18 @@
    "value_score": 10.0,
    "conviction": 87.3,
    "tag": "cheap",
-   "fcf_yield": 0.1325
+   "fcf_yield": 0.129
+  },
+  {
+   "symbol": "JSG.L",
+   "name": "Johnson Service Group PLC",
+   "market": "UK",
+   "sector": "Industrials",
+   "score": 81.9,
+   "value_score": 10.0,
+   "conviction": 87.3,
+   "tag": "cheap",
+   "fcf_yield": 0.2315
   },
   {
    "symbol": "VMD",
@@ -232,7 +243,7 @@
    "value_score": 8.33,
    "conviction": 87.1,
    "tag": "fair",
-   "fcf_yield": 0.087
+   "fcf_yield": 0.0836
   },
   {
    "symbol": "STRA",
@@ -243,7 +254,7 @@
    "value_score": 10.0,
    "conviction": 86.9,
    "tag": "cheap",
-   "fcf_yield": 0.1382
+   "fcf_yield": 0.1446
   },
   {
    "symbol": "YU.L",
@@ -254,7 +265,7 @@
    "value_score": 9.67,
    "conviction": 86.7,
    "tag": "cheap",
-   "fcf_yield": 0.0963
+   "fcf_yield": 0.1008
   },
   {
    "symbol": "CXM",
@@ -265,7 +276,7 @@
    "value_score": 10.0,
    "conviction": 86.2,
    "tag": "cheap",
-   "fcf_yield": 0.1213
+   "fcf_yield": 0.131
   },
   {
    "symbol": "MAKO",
@@ -276,7 +287,18 @@
    "value_score": 9.67,
    "conviction": 86.1,
    "tag": "cheap",
-   "fcf_yield": 0.0888
+   "fcf_yield": 0.0836
+  },
+  {
+   "symbol": "ABDP.L",
+   "name": "AB Dynamics plc",
+   "market": "UK",
+   "sector": "Consumer Cyclical",
+   "score": 87.1,
+   "value_score": 8.33,
+   "conviction": 86.0,
+   "tag": "fair",
+   "fcf_yield": 0.101
   },
   {
    "symbol": "FRP.L",
@@ -287,7 +309,7 @@
    "value_score": 7.67,
    "conviction": 85.9,
    "tag": "fair",
-   "fcf_yield": 0.0701
+   "fcf_yield": 0.0716
   },
   {
    "symbol": "PAY.L",
@@ -298,7 +320,7 @@
    "value_score": 10.0,
    "conviction": 85.9,
    "tag": "cheap",
-   "fcf_yield": 0.293
+   "fcf_yield": 0.3047
   },
   {
    "symbol": "GFRD.L",
@@ -309,40 +331,18 @@
    "value_score": 10.0,
    "conviction": 85.7,
    "tag": "cheap",
-   "fcf_yield": 0.1224
-  },
-  {
-   "symbol": "ABDP.L",
-   "name": "AB Dynamics plc",
-   "market": "UK",
-   "sector": "Consumer Cyclical",
-   "score": 86.5,
-   "value_score": 8.33,
-   "conviction": 85.5,
-   "tag": "fair",
-   "fcf_yield": 0.1025
+   "fcf_yield": 0.1203
   },
   {
    "symbol": "GOOS",
    "name": "Canada Goose Holdings Inc.",
    "market": "US",
    "sector": "Consumer Cyclical",
-   "score": 79.1,
+   "score": 79.2,
    "value_score": 10.0,
    "conviction": 85.4,
    "tag": "cheap",
-   "fcf_yield": 0.2149
-  },
-  {
-   "symbol": "NIOX.L",
-   "name": "NIOX Group Plc",
-   "market": "UK",
-   "sector": "Healthcare",
-   "score": 89.0,
-   "value_score": 7.67,
-   "conviction": 85.3,
-   "tag": "fair",
-   "fcf_yield": 0.0581
+   "fcf_yield": 0.2228
   }
  ]
 }
