@@ -1,0 +1,444 @@
+{
+ "symbol": "LZ",
+ "price": 4.11,
+ "price_currency": "USD",
+ "reporting_currency": "USD",
+ "inputs": {
+  "base_year": "2025-12-31",
+  "base_revenue": 756043000.0,
+  "years": 10,
+  "revenue_growth": [
+   0.0576,
+   0.037,
+   0.0346,
+   0.0322,
+   0.0298,
+   0.0274,
+   0.025,
+   0.025,
+   0.025,
+   0.025
+  ],
+  "ebit_margin": [
+   0.045,
+   0.0454,
+   0.0458,
+   0.0461,
+   0.0465,
+   0.0465,
+   0.0465,
+   0.0465,
+   0.0465,
+   0.0465
+  ],
+  "tax_rate": 0.3,
+  "da_pct": 0.0484,
+  "capex_pct": 0.0439,
+  "nwc_pct": -0.3,
+  "sbc_pct": 0.1173,
+  "terminal_growth": 0.025,
+  "exit_ebitda_multiple": 12.807,
+  "risk_free": 0.050279998779296876,
+  "beta_raw": 1.2,
+  "beta_adjusted": 1.134,
+  "erp": 0.05,
+  "size_premium": 0.01,
+  "cost_of_equity": 0.117,
+  "cost_of_debt_pre_tax": 0.0606,
+  "debt_weight": 0.0207,
+  "wacc": 0.1154,
+  "mid_year": true,
+  "rationale": {
+   "growth": "Years 1\u20132 from analyst consensus (7 analysts: 5.8%, 3.7%); then a straight-line fade to 2.5% terminal growth by year 7.",
+   "ebit_margin": "Starts at last year's EBIT margin (4.5%) and moves to the 4-year median (4.7%) over 5 years.",
+   "tax": "Median effective tax rate (30.0%), kept within 15\u201330%.",
+   "reinvestment": "Historical medians: D&A 4.8%, capex 4.4% of revenue; working capital -30.0% of revenue, so each extra $1 of sales ties up $-0.30. Stock-based compensation (11.7% of revenue) stays inside GAAP EBIT and is not added back, so it is treated as a real cost. IFRS reporters: lease payments sit in financing cash flow, so check capex covers them.",
+   "wacc": "CAPM: risk-free 5.03% (US 10-year Treasury yield (CBOE ^TNX via Yahoo Finance)) + adjusted beta 1.13 \u00d7 ERP 5.0% + small-cap premium 1.0% = cost of equity 11.70%. Pre-tax cost of debt 6.06% (interest \u00f7 debt). Market-value weights: debt 2.1%.",
+   "exit_multiple": "Median peer EV/EBITDA (12.8x) as a cross-check terminal value."
+  },
+  "overrides": {}
+ },
+ "forecast": [
+  {
+   "year": 1,
+   "revenue": 799591076.8000001,
+   "growth": 0.0576,
+   "ebit": 35981598.456,
+   "ebit_margin": 0.045,
+   "nopat": 25187118.9192,
+   "da": 38700208.117120005,
+   "ebitda": 74681806.57312,
+   "capex": 35102048.27152,
+   "change_nwc": -13064423.040000021,
+   "sbc": 93792033.30864,
+   "fcff": 41849701.80480002,
+   "discount_factor": 0.9468576229179442,
+   "pv_fcff": 39625709.170717746
+  },
+  {
+   "year": 2,
+   "revenue": 829175946.6416,
+   "growth": 0.037,
+   "ebit": 37644587.97752865,
+   "ebit_margin": 0.0454,
+   "nopat": 26351211.584270053,
+   "da": 40132115.81745344,
+   "ebitda": 77776703.79498208,
+   "capex": 36400824.05756624,
+   "change_nwc": -8875460.952479983,
+   "sbc": 97262338.54105969,
+   "fcff": 38957964.29663723,
+   "discount_factor": 0.8488951254419439,
+   "pv_fcff": 33071225.98855663
+  },
+  {
+   "year": 3,
+   "revenue": 857865434.3953993,
+   "growth": 0.0346,
+   "ebit": 39290236.89530929,
+   "ebit_margin": 0.0458,
+   "nopat": 27503165.8267165,
+   "da": 41520687.02473733,
+   "ebitda": 80810923.92004663,
+   "capex": 37660292.56995803,
+   "change_nwc": -8606846.326139795,
+   "sbc": 100627615.45458034,
+   "fcff": 39970406.60763559,
+   "discount_factor": 0.7610678908391105,
+   "pv_fcff": 30420193.052854862
+  },
+  {
+   "year": 4,
+   "revenue": 885488701.3829312,
+   "growth": 0.0322,
+   "ebit": 40821029.13375313,
+   "ebit_margin": 0.0461,
+   "nopat": 28574720.39362719,
+   "da": 42857653.14693387,
+   "ebitda": 83678682.280687,
+   "capex": 38872953.99071068,
+   "change_nwc": -8286980.09625957,
+   "sbc": 103867824.67221783,
+   "fcff": 40846399.64610994,
+   "discount_factor": 0.6823273183065363,
+   "pv_fcff": 27870614.333007246
+  },
+  {
+   "year": 5,
+   "revenue": 911876264.6841426,
+   "growth": 0.0298,
+   "ebit": 42402246.30781263,
+   "ebit_margin": 0.0465,
+   "nopat": 29681572.415468838,
+   "da": 44134811.2107125,
+   "ebitda": 86537057.51852512,
+   "capex": 40031368.01963386,
+   "change_nwc": -7916268.990363407,
+   "sbc": 106963085.84744993,
+   "fcff": 41701284.59691088,
+   "discount_factor": 0.6117332959535022,
+   "pv_fcff": 25510064.271963306
+  },
+  {
+   "year": 6,
+   "revenue": 936861674.3364881,
+   "growth": 0.0274,
+   "ebit": 43564067.856646694,
+   "ebit_margin": 0.0465,
+   "nopat": 30494847.499652684,
+   "da": 45344105.03788602,
+   "ebitda": 88908172.89453271,
+   "capex": 41128227.50337183,
+   "change_nwc": -7495622.895703661,
+   "sbc": 109893874.39967006,
+   "fcff": 42206347.92987054,
+   "discount_factor": 0.5484429764689818,
+   "pv_fcff": 23147775.084543645
+  },
+  {
+   "year": 7,
+   "revenue": 960283216.1949003,
+   "growth": 0.025,
+   "ebit": 44653169.55306286,
+   "ebit_margin": 0.0465,
+   "nopat": 31257218.687144004,
+   "da": 46477707.66383317,
+   "ebitda": 91130877.21689603,
+   "capex": 42156433.19095612,
+   "change_nwc": -7026462.557523644,
+   "sbc": 112641221.25966181,
+   "fcff": 42604955.717544705,
+   "discount_factor": 0.4917007140657896,
+   "pv_fcff": 20948887.149058077
+  },
+  {
+   "year": 8,
+   "revenue": 984290296.5997727,
+   "growth": 0.025,
+   "ebit": 45769498.79188943,
+   "ebit_margin": 0.0465,
+   "nopat": 32038649.154322598,
+   "da": 47639650.35542899,
+   "ebitda": 93409149.14731842,
+   "capex": 43210344.020730026,
+   "change_nwc": -7202124.121461725,
+   "sbc": 115457251.79115334,
+   "fcff": 43670079.61048329,
+   "discount_factor": 0.44082904255494854,
+   "pv_fcff": 19251039.382987726
+  },
+  {
+   "year": 9,
+   "revenue": 1008897554.0147669,
+   "growth": 0.025,
+   "ebit": 46913736.26168666,
+   "ebit_margin": 0.0465,
+   "nopat": 32839615.38318066,
+   "da": 48830641.61431472,
+   "ebitda": 95744377.87600139,
+   "capex": 44290602.62124827,
+   "change_nwc": -7382177.224498272,
+   "sbc": 118343683.08593217,
+   "fcff": 44761831.60074539,
+   "discount_factor": 0.3952205868342734,
+   "pv_fcff": 17690797.353023518
+  },
+  {
+   "year": 10,
+   "revenue": 1034119992.865136,
+   "growth": 0.025,
+   "ebit": 48086579.66822883,
+   "ebit_margin": 0.0465,
+   "nopat": 33660605.76776018,
+   "da": 50051407.654672585,
+   "ebitda": 98137987.32290141,
+   "capex": 45397867.68677948,
+   "change_nwc": -7566731.655110728,
+   "sbc": 121302275.16308045,
+   "fcff": 45880877.39076401,
+   "discount_factor": 0.3543308112195387,
+   "pv_fcff": 16257008.505333604
+  }
+ ],
+ "gordon": {
+  "pv_fcff": 253793314.29204637,
+  "terminal_value": 520220125.28244585,
+  "pv_terminal": 174534283.62660286,
+  "enterprise_value": 428327597.9186492,
+  "equity_value": 617064597.9186492,
+  "per_share_reporting": 3.7361810781036753,
+  "per_share_price_ccy": 3.7361810781036753,
+  "tv_share_of_ev": 0.40747849187096175
+ },
+ "exit_multiple": {
+  "pv_fcff": 253793314.29204637,
+  "terminal_value": 1256853203.6443985,
+  "pv_terminal": 421675292.5557723,
+  "enterprise_value": 675468606.8478186,
+  "equity_value": 864205606.8478186,
+  "per_share_reporting": 5.232561788160786,
+  "per_share_price_ccy": 5.232561788160786,
+  "tv_share_of_ev": 0.6242707481604318
+ },
+ "implied_exit_ebitda_multiple": 5.3009047716739515,
+ "per_share": {
+  "value_price_ccy": 3.7361810781036753,
+  "upside": -0.090953508977208
+ },
+ "sensitivity": {
+  "wacc": [
+   0.1054,
+   0.1104,
+   0.1154,
+   0.1204,
+   0.1254
+  ],
+  "terminal_growth": [
+   0.015,
+   0.02,
+   0.025,
+   0.03,
+   0.035
+  ],
+  "value_per_share_price_ccy": [
+   [
+    3.884501004097818,
+    3.957513561572237,
+    4.039607282911633,
+    4.132588765701877,
+    4.238777845479373
+   ],
+   [
+    3.7461167573753054,
+    3.8088744721901997,
+    3.878980865554847,
+    3.9578069595867387,
+    4.047087442747528
+   ],
+   [
+    3.621642682491256,
+    3.6759103500141213,
+    3.7361810781036753,
+    3.803509268498798,
+    3.879211611928139
+   ],
+   [
+    3.5090883478760935,
+    3.5562693085423516,
+    3.608395862569853,
+    3.6662886283260607,
+    3.7309604064658988
+   ],
+   [
+    3.406824683018698,
+    3.44804649925033,
+    3.4933740740707697,
+    3.54345296700656,
+    3.5990715604883445
+   ]
+  ]
+ },
+ "comps": [
+  {
+   "method": "EV / LTM revenue",
+   "key": "ev_revenue",
+   "peer_multiples": {
+    "p25": 1.545,
+    "median": 2.5525,
+    "p75": 5.74625
+   },
+   "n_peers": 8,
+   "company_multiple": 0.6145182261167024,
+   "implied_price": {
+    "p25": 8.602892688982443,
+    "median": 13.467672968620185,
+    "p75": 28.88890574092097
+   }
+  },
+  {
+   "method": "EV / LTM EBITDA",
+   "key": "ev_ebitda",
+   "peer_multiples": {
+    "p25": 6.4350000000000005,
+    "median": 12.807,
+    "p75": 19.869500000000002
+   },
+   "n_peers": 7,
+   "company_multiple": 5.176146771161199,
+   "implied_price": {
+    "p25": 4.831641431123447,
+    "median": 8.484409755322915,
+    "p75": 12.533009298583861
+   }
+  },
+  {
+   "method": "EV / LTM EBIT",
+   "key": "ev_ebit",
+   "peer_multiples": {
+    "p25": 13.753531042134416,
+    "median": 23.955283470854408,
+    "p75": 28.748309955686405
+   },
+   "n_peers": 7,
+   "company_multiple": 10.540893573087843,
+   "implied_price": {
+    "p25": 5.0143514413617645,
+    "median": 7.886125677396815,
+    "p75": 9.235353672091565
+   }
+  },
+  {
+   "method": "P / E (LTM)",
+   "key": "pe",
+   "peer_multiples": {
+    "p25": 15.87653225,
+    "median": 19.642581999999997,
+    "p75": 28.1194295
+   },
+   "n_peers": 4,
+   "company_multiple": 33.26656329331046,
+   "implied_price": {
+    "p25": 1.961505520488243,
+    "median": 2.426791469506383,
+    "p75": 3.4740846003843155
+   }
+  }
+ ],
+ "football_field": [
+  {
+   "method": "EV / LTM revenue",
+   "group": "Trading comparables",
+   "low": 8.602892688982443,
+   "high": 28.88890574092097,
+   "mid": 13.467672968620185,
+   "note": "1.5x\u20135.7x across 8 peers"
+  },
+  {
+   "method": "EV / LTM EBITDA",
+   "group": "Trading comparables",
+   "low": 4.831641431123447,
+   "high": 12.533009298583861,
+   "mid": 8.484409755322915,
+   "note": "6.4x\u201319.9x across 7 peers"
+  },
+  {
+   "method": "EV / LTM EBIT",
+   "group": "Trading comparables",
+   "low": 5.0143514413617645,
+   "high": 9.235353672091565,
+   "mid": 7.886125677396815,
+   "note": "13.8x\u201328.7x across 7 peers"
+  },
+  {
+   "method": "P / E (LTM)",
+   "group": "Trading comparables",
+   "low": 1.961505520488243,
+   "high": 3.4740846003843155,
+   "mid": 2.426791469506383,
+   "note": "15.9x\u201328.1x across 4 peers"
+  },
+  {
+   "method": "DCF \u2013 Gordon growth",
+   "group": "Discounted cash flow",
+   "low": 3.5562693085423516,
+   "high": 3.9578069595867387,
+   "mid": 3.7361810781036753,
+   "note": "WACC 11.0%\u201312.0%, terminal growth 2.0%\u20133.0%"
+  },
+  {
+   "method": "DCF \u2013 exit multiple",
+   "group": "Discounted cash flow",
+   "low": 4.833850963280718,
+   "high": 5.6312726130408555,
+   "mid": 5.232561788160786,
+   "note": "10.8x\u201314.8x EBITDA in year 10"
+  },
+  {
+   "method": "Analyst price targets",
+   "group": "Market",
+   "low": 4.5,
+   "high": 8.0,
+   "mid": 6.0,
+   "note": "Consensus range (Yahoo Finance)"
+  },
+  {
+   "method": "52-week trading range",
+   "group": "Market",
+   "low": 3.815,
+   "high": 10.51,
+   "mid": 4.11,
+   "note": "Last 12 months"
+  }
+ ],
+ "scenarios": [],
+ "target": {
+  "price": 4.595890845259162,
+  "upside": 0.11822161685137744,
+  "rating": "Hold",
+  "method": "Target = 50% DCF (Gordon growth) + 25% peer-median EV/EBITDA + 25% peer-median P/E",
+  "bands": "Buy above +15%, Sell below -10%"
+ },
+ "flags": [
+  "Gordon and exit-multiple values differ by +40%: check terminal assumptions."
+ ]
+}
